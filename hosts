@@ -16,3 +16,6 @@
 0.0.0.0 st.hybrid.ai
 0.0.0.0 wcm-ru.frontend.weborama.fr
 0.0.0.0 wcm.weborama-tech.ru
+
+# habr.com
+0.0.0.0 sentry.srv.habr.com
