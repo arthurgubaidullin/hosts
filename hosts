@@ -19,3 +19,9 @@
 
 # habr.com
 0.0.0.0 sentry.srv.habr.com
+0.0.0.0 cdn.skcrtxr.com
+0.0.0.0 cdn-c.skcrtxr.com
+0.0.0.0 csync.skcrtxr.com
+0.0.0.0 mc.acint.net
+0.0.0.0 sync.bumlam.com
+0.0.0.0 amc.yandex.ru
